@@ -1,4 +1,4 @@
-After selection of an armature in the plugin, one of the two things that will happen is that every bone in the armature will be sorted out in a specific bone layer and bone group (Which includes being given a specific color depending on what purpose they serve).
+After selection of an armature in the plugin, every bone in the armature will be sorted out in a specific bone layer and bone group (Which includes being given a specific color depending on what purpose they serve).
 
 There are 6 bone types, each with a distinctive color and collectively occupying 10 bone layers in total. The bone types are as follows:
 
