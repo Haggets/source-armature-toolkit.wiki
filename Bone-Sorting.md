@@ -7,6 +7,7 @@ There are 6 bone types, each with a distinctive color and collectively occupying
 * Layer: 0
 ## Symmetrical Bones
 * Purpose: For bones with pairs (Doesn't necessarily need for the other side to be present to be marked as one)
+
 Separated into 4 slots:
 ### Left Arm
 * Color: Red
