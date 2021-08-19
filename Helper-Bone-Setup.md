@@ -18,6 +18,6 @@ The affected helper bones are as follows:
 * Max Rotation: 45°
 
 # Notes
-There _are_ more helper bones in standard armatures (Such as the bicep) but not all of them are given a purpose (That i'm aware of), so they're left untouched.
+There _are_ more helper bones in standard armatures (Such as the bicep) but not all of them are given a purpose (That i'm aware of) in game, so constraints are not added to them.
 
-These rotational values _can_ be modified to your desire, but the values given should be enough in the majority of cases.
+These rotational values _can_ be modified to your desire, but the values given should be enough in the majority of cases. And if for any reason you do not want these constraints, you can simply hide the "Procedural Bone" constraint in the helper bone to disable it (Removing it will make the plugin recreate it when the armature is deselected and reselected).
