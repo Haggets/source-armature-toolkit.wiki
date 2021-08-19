@@ -1,13 +1,20 @@
 This page will lead to how every function works in detail.
 
-### After selection
+### Before Selection
+***
 
-* Bone Sorting
-* Helper Bone Setup
+* **Armature Generation**
+
+### After Selection
+***
+
+* **[Bone Sorting](https://github.com/Haggets/source-armature-toolkit/wiki/Bone-Sorting)**
+* **[Helper Bone Setup](https://github.com/Haggets/source-armature-toolkit/wiki/Helper-Bone-Setup)**
 
 ### Functions
+***
 
-* Armature Rename
-* Constraint Symmetry
-* Weight Armature
-* Rigify Retarget
+* **Armature Rename**
+* **Constraint Symmetry**
+* **Weight Armature**
+* **Rigify Retarget**
