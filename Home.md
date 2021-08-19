@@ -1,4 +1,4 @@
-This page will lead to how every function works in detail.
+Home page that leads to everything this plugin is capable of doing.
 
 ### Before Selection
 ***
