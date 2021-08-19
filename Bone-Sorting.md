@@ -26,7 +26,7 @@ Separated into 4 slots:
 * Color: Yellow
 * Layer: 5
 ## Attachments
-Separated into 2 slots
+Separated into 2 slots:
 ### General Attachments
 * Color: Brown
 * Layer: 6
