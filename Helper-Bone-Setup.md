@@ -22,7 +22,7 @@ There _are_ more helper bones in standard armatures (Such as the bicep) but not 
 
 These rotational values _can_ be modified to your desire, but the values given should be enough in the majority of cases. And if for any reason you do not want these constraints, you can simply hide the "Procedural Bone" constraint in the helper bone to disable it (Removing it will make the plugin recreate it when the armature is deselected and reselected).
 
-Lasty, there could be a chance that the helper bones are configured with wrong orientations (Rotating the driver making the helper rotate on the wrong axis, or rotating the driver in the wrong axis making the helper rotate), while this may only really happen in heavily modified armatures, the orientations can be reconfigured in the "Map To" (Driver rotation) and "Map From" (Driver rotation) tab in the "Procedural Bone" constraint.
+Lastly, there could be a chance that the helper bones are configured with wrong orientations (Rotating the driver making the helper rotate on the wrong axis, or rotating the driver in the wrong axis making the helper rotate), while this may only really happen in heavily modified armatures, the orientations can be reconfigured in the "Map To" (Driver rotation) and "Map From" (Driver rotation) tab in the "Procedural Bone" constraint.
 
 # Examples
 With the hand bone rotated 90°...
