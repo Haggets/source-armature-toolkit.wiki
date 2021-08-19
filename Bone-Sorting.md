@@ -41,4 +41,12 @@ Separated into 2 slots
 * Color: Purple
 * Layer: 9
 
+# Note
 Keep in mind the following. The sorting is based on bone names, meaning that if for example, your clavicle bone is not named under the standard scheme of that armature type, it will not be detected as a clavicle bone and will not be part of the symmetrical bone type, which may break stuff. This includes every other bone type.
+
+# Examples
+## Before bone sorting
+![Armature before bone sorting.](https://imgur.com/O9dQ1sF)
+
+## After bone sorting
+![Armature after bone sorting](https://imgur.com/a/Pj1QsDY)
