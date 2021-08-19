@@ -3,7 +3,7 @@ This page will lead to how every function works in detail.
 ### Before Selection
 ***
 
-* **Armature Generation**
+* **[Armature Generation](https://github.com/Haggets/source-armature-toolkit/wiki/Armature-Generation)**
 
 ### After Selection
 ***
