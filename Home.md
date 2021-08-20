@@ -16,7 +16,7 @@ Home page that leads to everything this plugin is capable of doing.
 ### Functions
 ***
 
-* **Armature Rename**
-* **Constraint Symmetry**
-* **Weight Armature**
-* **Rigify Retarget**
+* **[Armature Rename](https://github.com/Haggets/source-armature-toolkit/wiki/Armature-Rename)**
+* **[Constraint Symmetry](https://github.com/Haggets/source-armature-toolkit/wiki/Constraint-Symmetry)**
+* **[Weight Armature](https://github.com/Haggets/source-armature-toolkit/wiki/Weight-Armature)**
+* **[Rigify Retarget](https://github.com/Haggets/source-armature-toolkit/wiki/Rigify-Retarget)**
