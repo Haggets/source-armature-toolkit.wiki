@@ -1,5 +1,7 @@
 Home page that leads to everything this plugin is capable of doing.
 
+* [Armature Compatibility](https://github.com/Haggets/source-armature-toolkit/wiki/Armature-Compatibility)
+
 ### Before Selection
 ***
 
