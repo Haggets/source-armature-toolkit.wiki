@@ -47,7 +47,7 @@ Keep in mind the following. The sorting is based on bone names, meaning that if 
 
 # Examples
 ## Before bone sorting
-![Armature before bone sorting.](https://cdn.discordapp.com/attachments/814540072766275635/877764376919179325/PreBoneSorting.png)
+![Armature before bone sorting.](https://i.imgur.com/mKiaS5k.png)
 
 ## After bone sorting
-![Armature after bone sorting](https://cdn.discordapp.com/attachments/814540072766275635/877764388516425788/PostBoneSorting.png)
+![Armature after bone sorting](https://i.imgur.com/DodmjDc.png)
