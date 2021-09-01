@@ -8,3 +8,6 @@ Only standard armature bones as well as helper bones will be renamed, any other 
 
 ## With Armature Rename
 [![](https://i.imgur.com/7zL7Mam.png)](https://i.imgur.com/PQPxkSJ.mp4 "")
+
+# Notes
+This function is not needed with S&Box or Team Fortress 2 armatures as their side differentiators are already at the end of the bone name, so it's disabled for those armatures.
