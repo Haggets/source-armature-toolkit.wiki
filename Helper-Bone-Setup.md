@@ -27,6 +27,6 @@ Lastly, there could be a chance that the helper bones are configured with wrong 
 # Examples
 With the hand bone rotated 90°...
 ## Without constraints
-![Without constraints](https://cdn.discordapp.com/attachments/814540072766275635/877771341795819580/PreConstraints.png)
+![Without constraints](https://i.imgur.com/rICUIyo.gif)
 ## With constraints
-![With constraints](https://cdn.discordapp.com/attachments/814540072766275635/877771351816028160/PostConstraints.png)
+![With constraints](https://i.imgur.com/hfkEp80.gif)
