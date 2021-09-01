@@ -9,7 +9,7 @@ This plugin is able to operate without issues (Give or take some functions since
 ### Garry's Mod
 * Full support
 ### Team Fortress 2
-* Partial support
+* Full support (Except face expressions for now)
 
 ## Titanfall Armatures
 * Full support (Except face expressions)
