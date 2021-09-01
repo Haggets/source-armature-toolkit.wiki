@@ -8,4 +8,4 @@ The position and rotation constraint of the selected side is absolute, which mea
 Very few armatures for some reason have wrong roll values on the UpperArm bone causing said bone to rotate in the wrong direction which certainly isn't the intended result, _Opposite Arm Rotation Fix_ fixes that by inverting X,Z instead of X,Y in the rotation constraint.
 
 # Notes
-This function does not work with Team Fortress 2 armatures, so it's disabled with said armature type.
+This function does not work with Team Fortress 2 armatures, so it's disabled for said armature type.
