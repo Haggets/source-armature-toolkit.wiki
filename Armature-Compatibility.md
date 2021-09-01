@@ -12,11 +12,11 @@ This plugin is able to operate without issues (Give or take some functions since
 * Partial support
 
 ## Titanfall Armatures
-* Full support
+* Full support (Except face expressions)
 
 ## Source 2 Armatures
 ### S&Box
-* Full Support
+* Full Support (Except face expressions)
 
 # Notes
 Since Garry's Mod uses the standard armature naming system, it's likely that it'll work on most mods too, but if there is one that it does not work on, do mention it to me and i'll add support for it.
