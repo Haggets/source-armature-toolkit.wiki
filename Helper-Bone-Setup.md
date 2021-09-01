@@ -25,7 +25,7 @@ These rotational values _can_ be modified to your desire, but the values given s
 Lastly, there could be a chance that the helper bones are configured with wrong orientations (Rotating the driver making the helper rotate on the wrong axis, or rotating the driver in the wrong axis making the helper rotate), while this may only really happen in heavily modified armatures, the orientations can be reconfigured in the "Map To" (Driver rotation) and "Map From" (Driver rotation) tab in the "Procedural Bone" constraint.
 
 # Examples
-With the hand bone rotated 90°...
+Left hand bone rotated 90°...
 ## Without constraints
 ![Without constraints](https://i.imgur.com/rICUIyo.gif)
 ## With constraints
