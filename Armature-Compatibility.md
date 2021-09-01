@@ -19,4 +19,4 @@ This plugin is able to operate without issues (Give or take some functions since
 * Full Support (Except face expressions)
 
 # Notes
-Since Garry's Mod uses the standard armature naming system, it's likely that it'll work on most mods too, but if there is one that it does not work on, do mention it to me and i'll add support for it.
+Since most mods use the standard armature naming scheme (Half Life 2/Garry's Mod), it's likely that it'll work on most of them, but if there is one that it does not work on, do mention it to me and i'll add support for it.
